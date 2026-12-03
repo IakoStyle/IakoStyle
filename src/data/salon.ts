@@ -464,7 +464,6 @@ export const ritualServices: RitualService[] = [
     name: 'Rituale RINASCITA 2.0',
     duration: '1 ora 15 min',
     price: 135,
-    promoPrice: 95,
     desc: "Un’esperienza di rinnovamento che combina un’esfoliazione mirata del cuoio capelluto con un doppio trattamento nutriente e ristrutturante delle lunghezze. Favorisce la ricettività della cute e restituisce una capigliatura idratata, setosa e con un evidente stacco dalla radice.",
     treatwellMenuItemId: 'TR1361772448',
     treatwellOptionId: '1264196882',
