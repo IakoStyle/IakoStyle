@@ -77,7 +77,20 @@ function infoUrl(name: string) {
         </div>
 
         <div class="flex items-center justify-between border-t border-border pt-4">
-          <span class="font-display text-2xl font-bold text-gold">€ {{ s.price }}</span>
+            <span class="font-display flex items-baseline gap-2">
+              <span
+                v-if="s.promoPrice"
+                class="text-lg font-normal text-muted line-through"
+              >
+                € {{ s.price }}
+              </span>
+              <span
+                class="text-2xl font-bold"
+                :class="s.promoPrice ? 'text-red-600' : 'text-gold'"
+              >
+                € {{ s.promoPrice ?? s.price }}
+              </span>
+            </span>          
           <button
             v-if="s.bookable !== false"
             class="rounded-full bg-primary px-5 py-2 text-sm font-bold text-white transition-transform hover:scale-105"
