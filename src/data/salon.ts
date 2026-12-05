@@ -445,15 +445,6 @@ export const ritualSeason = 'Summer Ritual 2026'
 
 export const ritualServices: RitualService[] = [
   {
-    name: 'Rituale RINASCITA 2.0',
-    duration: '1 ora 15 min',
-    price: 135,
-    promoPrice: 95,
-    desc: "Un’esperienza di rinnovamento che combina un’esfoliazione mirata del cuoio capelluto con un doppio trattamento nutriente e ristrutturante delle lunghezze. Favorisce la ricettività della cute e restituisce una capigliatura idratata, setosa e con un evidente stacco dalla radice.",
-    treatwellMenuItemId: 'TR1361772448',
-    treatwellOptionId: '1264196882',
-  },
-  {
     name: 'Rituale Origine',
     duration: '1 ora',
     price: 48,
@@ -468,6 +459,14 @@ export const ritualServices: RitualService[] = [
     desc: "Durante l'estate, sole, sudorazione, salsedine, cloro e lavaggi frequenti possono alterare il naturale equilibrio del cuoio capelluto e impoverire la fibra capillare, provocando pizzicore, arrossamenti e una fastidiosa sensazione di tensione, oltre a capelli secchi, spenti e difficili da gestire. Attraverso oli nutrienti, attivi specifici e tecniche di massaggio rilassanti, il Rituale Rinascita lavora in profondità sia sulla cute che sulle lunghezze. Risultato: cute lenita e riequilibrata, sensazione di freschezza immediata, riduzione di prurito e fastidi, capelli nutriti in profondità, luminosità e vitalità dalla radice alle punte.",
     treatwellMenuItemId: 'TR1361674734',
     treatwellOptionId: '1264116725',
+  },
+  {
+    name: 'Rituale RINASCITA 2.0',
+    duration: '1 ora 15 min',
+    price: 135,
+    desc: "Un’esperienza di rinnovamento che combina un’esfoliazione mirata del cuoio capelluto con un doppio trattamento nutriente e ristrutturante delle lunghezze. Favorisce la ricettività della cute e restituisce una capigliatura idratata, setosa e con un evidente stacco dalla radice.",
+    treatwellMenuItemId: 'TR1361772448',
+    treatwellOptionId: '1264196882',
   },
   {
     name: 'Rituale ORIGINE 2.0',
